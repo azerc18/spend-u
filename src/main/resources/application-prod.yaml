@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://${DB_HOST}:${DB_PORT:5432}/${DB_NAME}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+
+security:
+  jwt:
+    cookie-secure: true
+
+logging:
+  level:
+    root: INFO
+    com.az.studyforge: INFO
